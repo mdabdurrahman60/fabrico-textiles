@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="md:col-span-5">
           {/* White plate keeps the original logo colours intact on the dark footer */}
           <Link to="/" aria-label="FABRICO Textiles Ltd. home" className="inline-block bg-white px-4 py-3">
-            <img src={logo} alt="FABRICO Textiles Ltd." className="h-12 w-auto" />
+            <img src={logo} alt="FABRICO Textiles Ltd." className="h-24" />
           </Link>
           <p className="mt-6 max-w-sm text-sm leading-relaxed">{company.short}</p>
           <div className="mt-6 flex gap-3">
