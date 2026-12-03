@@ -1,9 +1,10 @@
-// All demo photos live here. Replace any URL with your own photo
-// (e.g. '/images/warehouse.jpg' placed in /public/images, or an imported file).
-// If a URL fails to load, the component shows a branded woven-texture fallback.
+// Replace local image paths with files placed in /public/images.
+// External photos remain at their existing URLs.
 const u = (id, w = 1600) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75`
 
 export const images = {
+  logo: '/images/logo/fabrico-logo.png',
+  footerLogo: '/images/logo/fabrico-footer-logo.png',
   heroHome: u('1558769132-cb1aea458c5e', 2000),
   introRolls: u('1620799140188-3b2a02fd9a77', 1200),
   sourcingBg: u('1565193566173-7a0ee3dbe261', 1200),

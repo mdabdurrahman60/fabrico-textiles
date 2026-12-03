@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import logo from '../assets/logo.png'
+import { images } from '../data/images'
 import { nav, company, contact, socials } from '../data/content'
 
 export default function Footer() {
@@ -8,8 +8,8 @@ export default function Footer() {
       <div className="container-x grid gap-12 py-16 md:grid-cols-12">
         <div className="md:col-span-5">
           {/* White plate keeps the original logo colours intact on the dark footer */}
-          <Link to="/" aria-label="FABRICO Textiles Ltd. home" className="inline-block bg-white px-4 py-3">
-            <img src={logo} alt="FABRICO Textiles Ltd." className="h-24" />
+          <Link to="/" aria-label="FABRICO Textiles Ltd. home" className="inline-block px-4 py-3">
+            <img src={images.footerLogo} alt="FABRICO Textiles Ltd." className="h-48" />
           </Link>
           <p className="mt-6 max-w-sm text-sm leading-relaxed">{company.short}</p>
           <div className="mt-6 flex gap-3">

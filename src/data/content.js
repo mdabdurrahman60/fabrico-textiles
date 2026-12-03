@@ -72,10 +72,10 @@ export const values = [
 
 // Placeholder contact details: replace with real information
 export const contact = [
-  { icon: MapPin, label: 'Office Address', value: '[Company Address]' },
-  { icon: Phone, label: 'Phone Number', value: '[Phone Number]' },
-  { icon: Mail, label: 'Email Address', value: '[Email Address]' },
-  { icon: Clock, label: 'Business Hours', value: '[Business Hours]' },
+  { icon: MapPin, label: 'Office Address', value: 'D.O.H.S Baridhara' },
+  { icon: Phone, label: 'Phone Number', value: '+88 01711368404' },
+  { icon: Mail, label: 'Email Address', value: ' khokon@fabricotextile.com' },
+  { icon: Clock, label: 'Business Hours', value: '24 Hours' },
 ]
 
 export const socials = [

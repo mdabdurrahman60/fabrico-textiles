@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
-import logo from '../assets/logo.png'
+import { images } from '../data/images'
 import Button from './Button'
 import { nav } from '../data/content'
 
@@ -26,7 +26,7 @@ export default function Navbar() {
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-2 focus:bg-white focus:p-2">Skip to content</a>
       <div className="container-x flex h-20 items-center justify-between">
         <Link to="/" aria-label="FABRICO Textiles Ltd. home" onClick={() => setOpen(false)}>
-          <img src={logo} alt="FABRICO Textiles Ltd." className="h-24" />
+          <img src={images.logo} alt="FABRICO Textiles Ltd." className="h-24" />
         </Link>
         <nav aria-label="Main" className="hidden items-center gap-10 md:flex">
           {nav.map((n) => <NavLink key={n.to} to={n.to} end className={linkCls}>{n.label}</NavLink>)}
