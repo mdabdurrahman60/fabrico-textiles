@@ -72,9 +72,9 @@ export const values = [
 
 // Placeholder contact details: replace with real information
 export const contact = [
-  { icon: MapPin, label: 'Office Address', value: 'D.O.H.S Baridhara' },
+  { icon: MapPin, label: 'Office Address', value: 'House: 39(Level 0), Road: 20, Nikunja 2, Khilkhet, Dhaka-1229' },
   { icon: Phone, label: 'Phone Number', value: '+88 01711368404' },
-  { icon: Mail, label: 'Email Address', value: ' khokon@fabricotextile.com' },
+  { icon: Mail, label: 'Email Address', value: ' khokon.ceo@fabricotextile.com' },
   { icon: Clock, label: 'Business Hours', value: '24 Hours' },
 ]
 
