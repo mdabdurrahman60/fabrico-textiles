@@ -10,11 +10,11 @@ export const nav = [
 ]
 
 export const company = {
-  name: 'FABRICO Textiles Ltd.',
+  name: 'FABRICO Textile ',
   heroText: 'Bringing quality fabrics from trusted international sources to businesses across Bangladesh through reliable sourcing and distribution.',
-  short: 'FABRICO Textiles Ltd. is a fabric sourcing, importing and distribution company based in Bangladesh, connecting international manufacturers with local businesses.',
+  short: 'FABRICO Textile is a fabric sourcing, importing and supplying company based in Bangladesh, connecting international manufacturers with local businesses.',
   intro: [
-    'FABRICO Textiles Ltd. is a Bangladesh-based fabric sourcing, importing and distribution company. We work with trusted manufacturers and suppliers in China and other international markets to bring quality fabrics to the local industry.',
+    'FABRICO Textile is a Bangladesh-based fabric sourcing, importing and supplying company. We work with trusted manufacturers and suppliers in China and other international markets to bring quality fabrics to the local industry.',
     'From selection to delivery, we focus on dependable supply and lasting relationships, helping businesses and customers across Bangladesh find the right materials with confidence.',
   ],
   who: [

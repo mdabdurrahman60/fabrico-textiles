@@ -36,7 +36,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-white/10 py-6 text-center text-xs tracking-wider">
-        &copy; {new Date().getFullYear()} FABRICO Textiles Ltd. All rights reserved.
+        &copy; 2025 FABRICO Textile All rights reserved.
       </div>
     </footer>
   )

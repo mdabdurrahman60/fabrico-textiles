@@ -18,7 +18,7 @@ export default function About() {
             <ImageCard src={images.aboutWho} alt="Fabric stock and textile materials" className="relative aspect-[4/5] w-full" />
           </Reveal>
           <Reveal delay={120}>
-            <SectionHeading align="left" eyebrow="Who We Are" title="Fabric Sourcing, Importing and Distribution" className="mb-8" />
+            <SectionHeading align="left" eyebrow="Who We Are" title="Fabric Sourcing, Importing and Supplying" className="mb-8" />
             {company.who.map((p) => <p key={p} className="mb-5 leading-[1.8] text-charcoal/75">{p}</p>)}
           </Reveal>
         </div>
