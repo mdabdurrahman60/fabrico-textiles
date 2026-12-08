@@ -17,7 +17,7 @@ export default function Home() {
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-charcoal/90 via-burgundy-dark/70 to-charcoal/20" />
         <div className="container-x py-28">
           <Reveal className="max-w-3xl">
-            <p className="eyebrow">Textile Sourcing &amp; Distribution</p>
+            <p className="eyebrow">Textile Sourcing &amp; Supplying</p>
             <span className="my-7 block h-px w-20 bg-gold" />
             <h1 className="font-display text-4xl uppercase leading-[1.1] tracking-wider sm:text-5xl lg:text-7xl">
               Connecting Global Textile Excellence.
